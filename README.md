@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Amina(ta)
+# 👋 Hello, ici Mina !
 
 🎯 **Business Analyst**  
 Je fais le lien entre le métier et la technique : je transforme des besoins en fonctionnalités qui ont du sens.
